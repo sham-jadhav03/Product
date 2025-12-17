@@ -8,10 +8,30 @@
     --black: black;
 }
 
+@font-face {
+    font-family: aeonik;
+    font-weight: 200;
+    src: url(./AeonikTRIAL-Light.otf);
+}
+
+@font-face {
+    font-family: aeonik;
+    font-weight: 500;
+    src: url(./AeonikTRIAL-Regular.otf);
+}
+
+@font-face {
+    font-family: aeonik;
+    font-weight: 700;
+    src: url(./AeonikTRIAL-Bold.otf);
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: aeonik;
+    color: var(--pri);
 }
 
 html,
@@ -23,5 +43,55 @@ body {
 #main{
     height: 100%;
     width: 100%;
+    padding-top: 100px;
     background-color: var(--sec);
+}
+
+section .allElems{
+    height: 100%;
+    width: 100%;
+    padding: 40px;
+    overflow: auto;
+    position: absolute;
+}
+
+
+.allElems .allFeatures{
+   display: flex;
+   flex-wrap: wrap;
+   align-items: flex-start;
+   justify-content: space-between;
+}
+
+.elem {
+    height: 300px;
+    font-weight: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    -webkit-transition: all ease 0.2s;
+    -o-transition: all ease 0.2s;
+    transition: all ease 0.2s;
+    cursor: pointer;
+    -webkit-box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    -o-object-fit: cover;
+}
+
+.elem h2{
+    position: absolute;
+    bottom: 4%;
+    font-weight: 500;
+    font-size: 33px;
+    right: 5%;
+}
+
+.elem:active{
+    scale: 0.97;
 }
