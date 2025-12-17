@@ -1,0 +1,27 @@
+:root{
+    --pri: #f6f0f0;
+    --sec: #4d250d;
+    --tri1: #efac10;
+    --tri2: #785029;
+    --green: green;
+    --red: red;
+    --black: black;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+}
