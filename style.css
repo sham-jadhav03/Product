@@ -108,11 +108,11 @@ section .allElems {
     background-color: var(--sec);
     padding: 40px;
     position: absolute;
-    /* top: 0; */
-    /* z-index: 999; */
+    top: 0;
+    z-index: 999;
 }
 
-.back{
+.back {
     position: absolute;
     right: 5%;
     background-color: var(--red);
@@ -122,6 +122,34 @@ section .allElems {
     font-weight: 500;
     font-size: 25px;
 }
-.back:active{
+
+.back:active {
     scale: 0.97;
+}
+
+.todo-list-fullpage h2{
+    font-size: 65px;
+}
+
+.todo-list-fullpage .todo-container{
+    height: 80%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.todo-list-fullpage .todo-container .addTask{
+    width: 33%;
+    height: 100%;
+    background-color: var(--tri2);
+    border-radius: 22px;
+}
+
+.todo-list-fullpage .todo-container .addTask form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
 }
